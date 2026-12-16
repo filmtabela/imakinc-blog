@@ -192,17 +192,17 @@ footer{background:#050D18;border-top:1px solid var(--border);padding:3rem 2rem 1
     </div>
     <div class="fp">
       <h3>Send Us a Message</h3><p>Fill in your details and we'll get back to you within a few hours.</p>
-      <form id="cf">
+      <form id="cf" method="post" action="/contact.php"><div style="position:absolute;left:-9999px"><input type="text" name="website" tabindex="-1" autocomplete="off"></div>
         <div class="f-row">
-          <div class="fg"><label>Your Name *</label><input type="text" placeholder="e.g. Rahul Sharma" required></div>
-          <div class="fg"><label>Phone Number *</label><input type="tel" placeholder="+91 98765 43210" required></div>
+          <div class="fg"><label>Your Name *</label><input type="text" name="name" placeholder="e.g. Rahul Sharma" required></div>
+          <div class="fg"><label>Phone Number *</label><input type="tel" name="phone" placeholder="+91 98765 43210" required></div>
         </div>
-        <div class="fg"><label>Email Address</label><input type="email" placeholder="yourname@gmail.com"></div>
+        <div class="fg"><label>Email Address</label><input type="email" name="email" placeholder="yourname@gmail.com"></div>
         <div class="f-row">
-          <div class="fg"><label>Interested In *</label><select required><option value="" disabled selected>Select...</option><option>MBBS Abroad</option><option>Undergraduate Degree</option><option>Postgraduate / Masters</option><option>Diploma / Private College</option><option>Not sure yet</option></select></div>
-          <div class="fg"><label>Preferred Country</label><select><option value="" disabled selected>Select...</option><option>Singapore</option><option>Malaysia</option><option>UK</option><option>Canada</option><option>Australia</option><option>Germany</option><option>Georgia (MBBS)</option><option>Kyrgyzstan (MBBS)</option><option>Russia (MBBS)</option><option>Philippines (MBBS)</option><option>Dubai</option><option>Malta</option><option>Not sure</option></select></div>
+          <div class="fg"><label>Interested In *</label><select name="interest" required><option value="" disabled selected>Select...</option><option>MBBS Abroad</option><option>Undergraduate Degree</option><option>Postgraduate / Masters</option><option>Diploma / Private College</option><option>Not sure yet</option></select></div>
+          <div class="fg"><label>Preferred Country</label><select name="country"><option value="" disabled selected>Select...</option><option>Singapore</option><option>Malaysia</option><option>UK</option><option>Canada</option><option>Australia</option><option>Germany</option><option>Georgia (MBBS)</option><option>Kyrgyzstan (MBBS)</option><option>Russia (MBBS)</option><option>Philippines (MBBS)</option><option>Dubai</option><option>Malta</option><option>Not sure</option></select></div>
         </div>
-        <div class="fg"><label>Your Message</label><textarea placeholder="Tell us about yourself &mdash; qualifications, budget, goals..."></textarea></div>
+        <div class="fg"><label>Your Message</label><textarea name="message" placeholder="Tell us about yourself &mdash; qualifications, budget, goals..."></textarea></div>
         <button type="submit" class="sbtn">&#128232; Send Message</button>
         <p class="fn">We reply within a few hours. Details never shared with third parties.</p>
         <div class="sm2" id="sm2">&#9989; Message sent! We'll be in touch very soon.</div>
@@ -266,7 +266,7 @@ footer{background:#050D18;border-top:1px solid var(--border);padding:3rem 2rem 1
   });
 })();
 </script>
-<script>document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();document.getElementById('sm2').style.display='block';this.reset();setTimeout(()=>document.getElementById('sm2').style.display='none',5000);});</script>
+<script>document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var f=this,b=f.querySelector('.sbtn'),m=document.getElementById('sm2'),t=b.innerHTML;b.disabled=true;b.textContent='Sending...';fetch('/contact.php',{method:'POST',body:new FormData(f),headers:{'Accept':'application/json'}}).then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok};});}).then(function(r){m.textContent=r.ok?"\u2705 Message sent! We'll be in touch very soon.":'Something went wrong. Please WhatsApp us on +91 90001 71849.';m.style.display='block';if(r.ok)f.reset();}).catch(function(){m.textContent='Network error. Please WhatsApp us on +91 90001 71849.';m.style.display='block';}).then(function(){b.disabled=false;b.innerHTML=t;setTimeout(function(){m.style.display='none';},7000);});});</script>
 <script src="/imak-float-contact.js"></script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"f504f8d2bc0541799a6209d707afa51d","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body></html>
