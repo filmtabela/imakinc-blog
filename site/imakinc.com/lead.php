@@ -59,7 +59,7 @@ $body .= "--- Paste this to Latha on WhatsApp ---\n";
 $body .= "New enquiry (Ref $ref)\nName: $name\nWhatsApp: $phone\nCountry: $country\nTopic: $topic\nPreferred time: " . ($pref ?: '-') . "\n";
 
 $headers = "From: IMAK Inc <info@imakinc.com>\r\nReply-To: info@imakinc.com\r\nContent-Type: text/plain; charset=utf-8";
-@mail('info@imakinc.com, theplatinumcapital@gmail.com', "New Latha lead $ref", $body, $headers);
+$mailOk = @mail('info@imakinc.com, theplatinumcapital@gmail.com', "New Latha lead $ref", $body, $headers);
 
 $wa = 'https://wa.me/918897440088?text=' . rawurlencode($waText);
 ?><!DOCTYPE html>
@@ -76,4 +76,4 @@ h1{font-size:1.6rem;margin:0 0 12px}p{color:#6A6277;line-height:1.7}
 <div class="r">Your reference: <?php echo htmlspecialchars($ref, ENT_QUOTES, 'UTF-8'); ?></div>
 <p>To speak sooner, you can also message her directly. The reference is filled in for you.</p>
 <a class="b" href="<?php echo htmlspecialchars($wa, ENT_QUOTES, 'UTF-8'); ?>" target="_blank" rel="noopener">Message Latha on WhatsApp</a>
-</div></body></html>
+</div><!-- mail:<?php echo $mailOk ? 'accepted' : 'failed'; ?> --></body></html>
