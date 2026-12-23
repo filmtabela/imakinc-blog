@@ -1,0 +1,67 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join our talent pool | IMAK HR Services, Hyderabad</title>
+<meta name="description" content="Share your CV with IMAK HR Services. We contact you when a role matches your profile. No fee for candidates.">
+<link rel="canonical" href="https://imakinc.com/careers.html">
+<meta property="og:title" content="Join the IMAK HR talent pool">
+<meta property="og:description" content="Share your CV. We contact you when a role matches. No fee for candidates.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#08101E;color:#D8E8F4;line-height:1.6}
+header,main,footer{max-width:640px;margin:0 auto;padding:0 20px}
+header{padding-top:22px}header a{color:#fff;text-decoration:none;font-weight:800}header span{color:#2290D8}
+h1{color:#fff;font-size:1.9rem;line-height:1.2;margin:34px 0 12px}
+p{color:#9fbdd4}
+.note{margin:18px 0;padding:12px 14px;border:1px solid #1d4568;border-radius:10px;background:#102038;color:#D8E8F4}
+form{margin:22px 0;background:#102038;border:1px solid #1d4568;border-radius:14px;padding:22px}
+label{display:block;font-size:.85rem;font-weight:600;margin:14px 0 5px}
+form label:first-of-type{margin-top:0}
+input,select{width:100%;padding:11px 12px;border-radius:8px;border:1px solid #2a5678;background:#0a1626;color:#fff;font-size:1rem}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:400}.check input{width:auto;margin-top:5px}
+.hp{position:absolute;left:-9999px}
+button{width:100%;margin-top:18px;padding:13px;border:0;border-radius:9px;background:#197CC0;color:#fff;font-weight:700;font-size:1rem;cursor:pointer}
+button:disabled{opacity:.6}
+#msg{margin-top:12px;font-weight:600}
+footer{font-size:.8rem;color:#7DA4BF;padding-bottom:36px}footer a{color:#4db8ff}
+</style></head><body>
+<header><a href="/">IMAK <span>HR Services</span></a></header>
+<main>
+<h1>Join our talent pool</h1>
+<p>We are building a pool of candidates in Hyderabad and across India. Share your CV and we will contact you if a role matches your profile.</p>
+<div class="note">This is a talent pool, not a specific job opening. IMAK never charges candidates any fee.</div>
+<form id="f" action="apply.php" method="post" enctype="multipart/form-data">
+<label for="name">Full name</label><input id="name" name="name" required maxlength="80" autocomplete="name">
+<label for="email">Email</label><input id="email" name="email" type="email" required maxlength="120" autocomplete="email">
+<label for="phone">Mobile number</label><input id="phone" name="phone" type="tel" required maxlength="20" autocomplete="tel">
+<label for="city">Current city</label><input id="city" name="city" required maxlength="60">
+<label for="role">Area of work</label>
+<select id="role" name="role" required><option value="">Choose one</option><option>Software development</option><option>Testing / QA</option><option>Data / Analytics / AI</option><option>Cloud / DevOps / Database</option><option>Sales / Business development</option><option>HR / Operations / Finance</option><option>Senior leadership</option><option>Other</option></select>
+<label for="skills">Key skills</label><input id="skills" name="skills" required maxlength="200" placeholder="For example: Java, Spring Boot, AWS">
+<label for="exp">Years of experience</label><input id="exp" name="exp" type="number" min="0" max="45" step="0.5" required>
+<label for="ctc">Current yearly package (optional)</label><input id="ctc" name="ctc" maxlength="40">
+<label for="ectc">Expected yearly package</label><input id="ectc" name="ectc" required maxlength="40">
+<label for="notice">Notice period</label>
+<select id="notice" name="notice" required><option value="">Choose one</option><option>Immediate</option><option>15 days</option><option>30 days</option><option>60 days</option><option>90 days</option></select>
+<label for="linkedin">LinkedIn profile link (optional)</label><input id="linkedin" name="linkedin" maxlength="200">
+<label for="cv">CV (PDF or Word, up to 4 MB)</label><input id="cv" name="cv" type="file" required accept=".pdf,.doc,.docx">
+<label class="check"><input type="checkbox" name="consent" value="yes" required><span>I agree that IMAK may keep my details and CV, contact me about jobs, and share them with hiring companies. I can ask for them to be deleted by writing to info@imakinc.com.</span></label>
+<input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button type="submit">Submit my profile</button>
+<div id="msg" role="status"></div>
+</form>
+</main>
+<footer>IMAK Inc, East Marredpally, Secunderabad 500026 &middot; <a href="mailto:info@imakinc.com">info@imakinc.com</a></footer>
+<script>
+var f=document.getElementById('f'),m=document.getElementById('msg');
+f.addEventListener('submit',function(e){
+  e.preventDefault();
+  var file=document.getElementById('cv').files[0],b=f.querySelector('button');
+  if(file&&file.size>4*1024*1024){m.textContent='Your CV is larger than 4 MB. Please upload a smaller file.';return;}
+  b.disabled=true;m.textContent='Sending...';
+  fetch('apply.php',{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
+    if(d.ok){f.reset();m.textContent='Thank you. We have your profile and will contact you if a role matches.';}
+    else{m.textContent=d.message||'Something went wrong. Please email your CV to info@imakinc.com.';}
+  }).catch(function(){m.textContent='Something went wrong. Please email your CV to info@imakinc.com.';}).then(function(){b.disabled=false});
+});
+</script>
+</body></html>
