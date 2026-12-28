@@ -24,7 +24,7 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get install -y sshpass >/dev/null
-          OPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null"
+          OPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null -o ConnectTimeout=30 -o ConnectionAttempts=4 -o ControlMaster=auto -o ControlPath=/tmp/cm-%C -o ControlPersist=300"
           R=u114546712@145.79.209.26
           ROOT=/home/u114546712/domains/imakinc.com/public_html
           STAMP=$(date -u +%Y%m%d-%H%M%S)
