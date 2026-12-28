@@ -1,0 +1,50 @@
+name: SEO and security headers patch (imakinc.com)
+# Patches the LIVE pages in place (safe to re-run). Backs up every file it may touch first.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['seo/**', '.github/workflows/seo-patch.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Back up, patch and upload changed files
+        env:
+          SSH_PASS: ${{ secrets.SSH_PASS }}
+        run: |
+          set -euo pipefail
+          sudo apt-get install -y sshpass >/dev/null
+          OPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null"
+          R=u114546712@145.79.209.26
+          ROOT=/home/u114546712/domains/imakinc.com/public_html
+          STAMP=$(date -u +%Y%m%d-%H%M%S)
+          run() { sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "$@"; }
+          LIST="cd $ROOT && { find . -type f -name '*.html'; ls .htaccess 2>/dev/null || true; }"
+          run "mkdir -p /home/u114546712/backups && $LIST | tar czf /home/u114546712/backups/imakinc.com-before-seo-$STAMP.tgz -T -"
+          mkdir orig work
+          run "cat /home/u114546712/backups/imakinc.com-before-seo-$STAMP.tgz" | tar xz -C orig
+          cp -a orig/. work/
+          python3 seo/patch.py imakinc.com work --htaccess
+          (cd work && find . -type f | while read -r f; do cmp -s "$f" "../orig/$f" || echo "$f"; done) > changed.txt
+          echo "Changed files: $(wc -l < changed.txt)"
+          [ -s changed.txt ] || exit 0
+          tar czf - -C work -T changed.txt | run "cd $ROOT && tar xzf -"
+          code=$(curl -s -o /dev/null -w '%{http_code}' "https://imakinc.com/?check=$STAMP")
+          if [ "$code" != "200" ]; then
+            echo "Home page returned $code, restoring the backup"
+            run "cd $ROOT && tar xzf /home/u114546712/backups/imakinc.com-before-seo-$STAMP.tgz"
+            [ -f orig/.htaccess ] || run "rm -f $ROOT/.htaccess"
+            exit 1
+          fi
+          curl -sI "https://imakinc.com/?check=$STAMP" | grep -iE 'strict-transport|x-content-type|x-frame' || echo "WARNING: headers not visible yet"
+          echo "Backup: backups/imakinc.com-before-seo-$STAMP.tgz"
