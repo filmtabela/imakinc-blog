@@ -393,6 +393,38 @@ footer{background:#050C18;border-top:1px solid rgba(255,255,255,0.06);padding:3r
   </div>
 </section>
 
+<section class="section" id="abroad-news" hidden>
+  <style>
+  .ab-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;max-width:1140px;margin:32px auto 0}
+  .ab-card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--accent);border-radius:10px;padding:20px;display:flex;flex-direction:column;gap:10px;text-align:left}
+  .ab-card .k{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+  .ab-card h3{margin:0;font-size:18px;line-height:1.35;color:var(--navy)}
+  .ab-card p{margin:0;font-size:14.5px;line-height:1.6;color:var(--muted)}
+  .ab-card a{margin-top:auto;font-size:13px;color:var(--accent)}
+  .ab-note a{color:var(--accent)}
+  .ab-note{max-width:760px;margin:24px auto 0;text-align:center;font-size:13px;color:var(--muted)}
+  </style>
+  <h2 class="section-title" style="text-align:center">Study and work abroad: <em>what's changing.</em></h2>
+  <div class="ab-grid" id="ab-grid"></div>
+  <p class="ab-note">For information only. Rules change, so check the official source before acting. IMAK does not offer job placement. <a href="#contact">Ask us about studying abroad</a>.</p>
+  <script>
+  (function(){
+    fetch('https://raw.githubusercontent.com/filmtabela/imakinc-blog/main/ops/abroad-shorts.json').then(function(r){return r.json()}).then(function(d){
+      var g=document.getElementById('ab-grid'),n=0;
+      d.items.slice(0,8).forEach(function(it){
+        if(!/^https:/.test(it.link))return;n++;
+        var c=document.createElement('div');c.className='ab-card';
+        [['span','k',it.country],['h3','',it.headline],['p','',it.summary]].forEach(function(x){
+          var e=document.createElement(x[0]);if(x[1])e.className=x[1];e.textContent=x[2];c.appendChild(e)});
+        var a=document.createElement('a');a.href=it.link;a.target='_blank';a.rel='noopener nofollow';a.textContent='Read at '+it.source;c.appendChild(a);
+        g.appendChild(c);
+      });
+      if(n)document.getElementById('abroad-news').hidden=false;
+    }).catch(function(){});
+  })();
+  </script>
+</section>
+
 <section class="section why-bg" id="why">
   <div class="section-inner">
     <div class="section-label">Why IMAK</div>
