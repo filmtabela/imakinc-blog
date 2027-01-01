@@ -49,3 +49,4 @@ for v in ('phone','desk'):
         x,y=(i%cols)*w,(i//cols)*(h//2+30)
         sheet.paste(im.crop((0,h//2,w,h)),(x,y+30)); ImageDraw.Draw(sheet).text((x+4,y+8),u[8:70],fill='white')
     sheet.thumbnail((1800,2400)); sheet.save(f'out/{v}.jpg',quality=80)
+# recheck
