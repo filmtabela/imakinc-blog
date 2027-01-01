@@ -200,7 +200,8 @@ footer p{font-size:0.75rem;color:var(--muted);}
     </div>
   </div>
 </div>
-<footer><p>&copy; 2026 IMAK Overseas Education, East Marredpally, Secunderabad, Hyderabad 500026 &middot; Mobile/WhatsApp: <a href="tel:+919000171849" style="color:inherit;">+91 90001 71849</a></p></footer>
+<footer><p>&copy; 2027 IMAK Overseas Education, East Marredpally, Secunderabad, Hyderabad 500026 &middot; Mobile/WhatsApp: <a href="tel:+919000171849" style="color:inherit;">+91 90001 71849</a></p></footer>
+<script id="cy">(function(){var y=Math.max(2027,new Date().getFullYear()),w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode())if(n.parentElement.closest('footer,[class*="foot"]'))n.nodeValue=n.nodeValue.replace(/(©|Copyright)( *)20[0-9][0-9]/,function(m,a,b){return a+b+y})})()</script>
 </body>
 </html>`;
 }
@@ -285,7 +286,8 @@ footer p{font-size:0.75rem;color:var(--muted);}
   </div>
 </div>
 <div class="blog-grid">${cards}</div>
-<footer><p>&copy; 2026 IMAK Overseas Education, East Marredpally, Secunderabad, Hyderabad 500026 &middot; Mobile/WhatsApp: <a href="tel:+919000171849" style="color:inherit;">+91 90001 71849</a></p></footer>
+<footer><p>&copy; 2027 IMAK Overseas Education, East Marredpally, Secunderabad, Hyderabad 500026 &middot; Mobile/WhatsApp: <a href="tel:+919000171849" style="color:inherit;">+91 90001 71849</a></p></footer>
+<script id="cy">(function(){var y=Math.max(2027,new Date().getFullYear()),w=document.createTreeWalker(document.body,4),n;while(n=w.nextNode())if(n.parentElement.closest('footer,[class*="foot"]'))n.nodeValue=n.nodeValue.replace(/(©|Copyright)( *)20[0-9][0-9]/,function(m,a,b){return a+b+y})})()</script>
 </body>
 </html>`;
 }

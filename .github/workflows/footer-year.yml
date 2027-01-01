@@ -1,0 +1,33 @@
+name: Footer year (patch live Hostinger pages)
+on:
+  push:
+    branches: [main]
+    paths: ['ops/footer-year-trigger.txt']
+  workflow_dispatch:
+concurrency:
+  group: site-deploy
+  cancel-in-progress: false
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Back up, patch, upload changed pages only
+        env:
+          SSH_PASS: ${{ secrets.SSH_PASS }}
+        run: |
+          sudo apt-get install -y sshpass >/dev/null
+          OPTS="-o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null"
+          R=u114546712@145.79.209.26
+          TS=$(date -u +%Y%m%d-%H%M%S)
+          for d in imakinc.com ftech.co.in imranahmedkhan.com; do
+            ROOT=domains/$d/public_html
+            W=/tmp/w/$d; mkdir -p $W
+            sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "cd ~/$ROOT && find . -type f \( -name '*.html' -o -name '*.htm' -o -name '*.php' \) -print0 | tar --null -czf - -T -" | tar -xzf - -C $W
+            touch /tmp/stamp; sleep 1
+            echo "== $d"; python3 ops/fix-year.py $W
+            (cd $W && find . -type f -newer /tmp/stamp) > /tmp/changed
+            [ -s /tmp/changed ] || continue
+            sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "mkdir -p ~/backups && cd ~/$ROOT && tar -czf ~/backups/$d-year-$TS.tgz -T -" < /tmp/changed
+            (cd $W && tar -czf - -T /tmp/changed) | sshpass -p "$SSH_PASS" ssh $OPTS -p 65002 $R "cd ~/$ROOT && tar -xzf -"
+          done
