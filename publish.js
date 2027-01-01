@@ -160,6 +160,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(8,16,30,0.97);backdrop-fil
 footer{background:#050D18;border-top:1px solid var(--border);padding:2rem;text-align:center;}
 footer p{font-size:0.75rem;color:var(--muted);}
 </style>
+<style id="ftfix">footer{padding-bottom:140px!important}@media(max-width:600px){table.data-table{display:block;overflow-x:auto}.page-body{grid-template-columns:minmax(0,1fr)!important}.page-body>*{min-width:0}}</style>
 </head>
 <body>
 <nav>
@@ -256,6 +257,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(8,16,30,0.97);backdrop-fil
 footer{background:#050D18;border-top:1px solid var(--border);padding:2rem;text-align:center;}
 footer p{font-size:0.75rem;color:var(--muted);}
 </style>
+<style id="ftfix">footer{padding-bottom:140px!important}@media(max-width:600px){table.data-table{display:block;overflow-x:auto}.page-body{grid-template-columns:minmax(0,1fr)!important}.page-body>*{min-width:0}}</style>
 </head>
 <body>
 <nav>

@@ -28,6 +28,19 @@ def fix(s):
         return s[:i.start()] + tail
     return s
 
+IMAK = ('<style id="ftfix">footer{padding-bottom:140px!important}@media(max-width:600px){table.data-table{display:block;overflow-x:auto}'
+        '.page-body{grid-template-columns:minmax(0,1fr)!important}.page-body>*{min-width:0}}</style>')
+FTECH = ('<style id="ftfix">footer div:first-child{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem 0}'
+         'footer div:last-child a{margin:0}</style>')
+
+def layout(s, path):
+    if 'id="ftfix"' in s or '<footer' not in s: return s
+    if 'imakinc' in path: css = IMAK
+    elif 'ai-visibility' in path and ('/ftech' in path or path.startswith('ftech')): css = FTECH
+    else: return s
+    # every template in a publisher has its own </head>
+    return s.replace('</head>', css + '\n</head>')
+
 if __name__ == '__main__':
     changed, left = 0, []
     for a in sys.argv[1:]:
@@ -35,7 +48,7 @@ if __name__ == '__main__':
         files = [a] if a.is_file() else [p for p in a.rglob('*') if p.suffix in ('.html', '.htm', '.php', '.js', '.mjs') and 'node_modules' not in p.parts]
         for p in files:
             s = p.read_bytes().decode('utf-8', 'surrogateescape')
-            n = fix(s)
+            n = layout(fix(s), str(p.resolve()))
             if n != s:
                 p.write_bytes(n.encode('utf-8', 'surrogateescape')); changed += 1
             if ANY.search(n) and 'id="cy"' not in n: left.append(str(p))
