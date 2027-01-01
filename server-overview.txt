@@ -1,0 +1,84 @@
+Warning: Permanently added '[145.79.209.26]:65002' (ED25519) to the list of known hosts.
+== /home/u114546712/domains/ftech.co.in/public_html
+total 272
+drwxr-xr-x 7 u114546712 o1009345517  4096 Dec 28 06:51 .
+drwxr-xr-x 3 u114546712 o1009345517  4096 Nov 17 13:50 ..
+drwxr-xr-x 2 u114546712 o1009345517  4096 Dec 28 06:51 ai-visibility
+-rw-r--r-- 1 u114546712 o1009345517 19551 Nov 17 13:53 apple-touch-icon.png
+drwxr-xr-x 2 u114546712 o1009345517  4096 Dec 28 06:51 blog
+-rw-r--r-- 1 u114546712 o1009345517 31951 Dec 28 06:51 blog.html
+-rw-r--r-- 1 u114546712 o1009345517 16369 May 18  2026 default.php
+drwxr-xr-x 3 u114546712 o1009345517  4096 Dec 28 06:51 es
+-rw-r--r-- 1 u114546712 o1009345517  3783 Nov 17 13:53 favicon.png
+-rw-r--r-- 1 u114546712 o1009345517  2441 Dec 13 05:24 ft-mobile.css
+-rw-r--r-- 1 u114546712 o1009345517  3897 Dec 13 05:24 ft-mobile.js
+-rw-r--r-- 1 u114546712 o1009345517   246 Dec 28 06:51 .htaccess
+-rw-r--r-- 1 u114546712 o1009345517  4659 Dec 13 05:24 icon-192.png
+-rw-r--r-- 1 u114546712 o1009345517  7321 Dec 13 05:24 icon-512.png
+-rw-r--r-- 1 u114546712 o1009345517 27351 Dec 28 06:51 index.html
+-rw-r--r-- 1 u114546712 o1009345517  1889 Nov  5 07:08 llms.txt
+-rw-r--r-- 1 u114546712 o1009345517 16971 Nov 17 13:53 logo-header.png
+-rw-r--r-- 1 u114546712 o1009345517  6975 Nov  5 07:08 logo.png
+-rw-r--r-- 1 u114546712 o1009345517   471 Dec 13 05:24 manifest.webmanifest
+drwxr-xr-x 3 u114546712 o1009345517  4096 Dec 28 06:51 pt
+-rw-r--r-- 1 u114546712 o1009345517    65 Nov  5 07:08 robots.txt
+drwxr-xr-x 2 u114546712 o1009345517  4096 Dec 28 06:51 shorts
+-rw-r--r-- 1 u114546712 o1009345517  2799 Nov  5 07:08 sitemap.xml
+-rw-r--r-- 1 u114546712 o1009345517   729 Dec 13 05:24 sw.js
+== /home/u114546712/domains/imakinc.com/public_html
+total 964
+drwxr-xr-x 5 u114546712 o1009345517  4096 Jan  1 16:58 .
+drwxr-xr-x 4 u114546712 o1009345517  4096 Dec 18 06:02 ..
+-rw-r--r-- 1 u114546712 o1009345517 24311 Jan  1 16:58 about-us.html
+-rw-r--r-- 1 u114546712 o1009345517  3688 Jan  1 16:58 apply.php
+drwxr-xr-x 2 u114546712 o1009345517  4096 Dec 28 06:57 blog
+-rw-r--r-- 1 u114546712 o1009345517 19448 Dec 28 06:57 blog.html
+-rw-r--r-- 1 u114546712 o1009345517 21984 Jan  1 16:58 book-an-appointment.html
+-rw-r--r-- 1 u114546712 o1009345517  6377 Jan  1 16:58 careers.html
+-rw-r--r-- 1 u114546712 o1009345517  2642 Jan  1 16:58 contact.php
+-rw-r--r-- 1 u114546712 o1009345517 23438 Jan  1 16:58 contact-us.html
+-rw-r--r-- 1 u114546712 o1009345517 37417 Jan  1 16:58 course-finder.html
+-rw-r--r-- 1 u114546712 o1009345517 10386 Jan  1 16:58 decision-report.html
+-rw-r--r-- 1 u114546712 o1009345517 16369 May 16  2026 default.php
+-rw-r--r-- 1 u114546712 o1009345517  2490 Jan  1 16:58 delivery-policy.html
+-rw-r--r-- 1 u114546712 o1009345517 26329 Jan  1 16:58 destinations.html
+drwxr-xr-x 2 u114546712 o1009345517  4096 Jan  1 16:58 for
+-rw-r--r-- 1 u114546712 o1009345517    53 Jul  6 08:06 google06fa30208496f561.html
+-rw-r--r-- 1 u114546712 o1009345517   799 Dec 28 06:57 .htaccess
+-rw-r--r-- 1 u114546712 o1009345517  1138 Dec 16 09:52 icon-192.png
+-rw-r--r-- 1 u114546712 o1009345517  2877 Dec 16 09:52 icon-512.png
+drwxr-xr-x 2 u114546712 o1009345517  4096 May 31  2026 images
+-rw-r--r-- 1 u114546712 o1009345517  1993 May 18  2026 imak-float-contact.js
+-rw-r--r-- 1 u114546712 o1009345517  2473 Dec 18 05:56 imak-ui.js
+-rw-r--r-- 1 u114546712 o1009345517 10258 Jan  1 16:58 index.html
+-rw-r--r-- 1 u114546712 o1009345517     0 Jun  1  2026 index.html.bak
+-rw-r--r-- 1 u114546712 o1009345517  4577 Jan  1 16:58 lead.php
+-rw-r--r-- 1 u114546712 o1009345517   264 Dec 16 09:52 manifest.webmanifest
+-rw-r--r-- 1 u114546712 o1009345517 29954 Jan  1 16:58 mbbs-in-georgia.html
+-rw-r--r-- 1 u114546712 o1009345517 30488 Jan  1 16:58 mbbs-in-kyrgyzstan.html
+-rw-r--r-- 1 u114546712 o1009345517 27386 Jan  1 16:58 mbbs-in-philippines.html
+-rw-r--r-- 1 u114546712 o1009345517 23193 Jan  1 16:58 mbbs-in-russia.html
+-rw-r--r-- 1 u114546712 o1009345517 24074 Jan  1 16:58 our-services.html
+-rw-r--r-- 1 u114546712 o1009345517 39266 Jan  1 16:58 overseas.html
+-rw-r--r-- 1 u114546712 o1009345517 10383 Jan  1 16:58 political-consulting.html
+-rw-r--r-- 1 u114546712 o1009345517  2987 Jan  1 16:58 refund-policy.html
+-rw-r--r-- 1 u114546712 o1009345517  1172 May 17  2026 sitemap.xml
+-rw-r--r-- 1 u114546712 o1009345517 31774 Jan  1 16:58 study-in-australia.html
+-rw-r--r-- 1 u114546712 o1009345517 32151 Jan  1 16:58 study-in-canada.html
+-rw-r--r-- 1 u114546712 o1009345517 27606 Jan  1 16:58 study-in-dubai.html
+== /home/u114546712/domains/imranahmedkhan.com/public_html
+total 932
+drwxr-xr-x 2 u114546712 o1009345517   4096 Dec 29 07:33 .
+drwxr-xr-x 3 u114546712 o1009345517   4096 Oct 28 13:01 ..
+-rw-r--r-- 1 u114546712 o1009345517  16369 May 20  2026 default.php.bak
+-rw-r--r-- 1 u114546712 o1009345517   1447 Dec 16 09:50 icon-192.png
+-rw-r--r-- 1 u114546712 o1009345517   3059 Dec 16 09:50 icon-512.png
+-rw-r--r-- 1 u114546712 o1009345517  23183 Oct 28 12:07 index-before-redesign.html
+-rw-r--r-- 1 u114546712 o1009345517  23336 Dec 29 07:33 index.html
+-rw-r--r-- 1 u114546712 o1009345517    284 Dec 16 09:50 manifest.webmanifest
+-rw-r--r-- 1 u114546712 o1009345517 124523 May 20  2026 photo-about.jpg
+-rw-r--r-- 1 u114546712 o1009345517 239972 May 20  2026 photo-g2.jpg
+-rw-r--r-- 1 u114546712 o1009345517 152196 May 20  2026 photo-g3.jpg
+-rw-r--r-- 1 u114546712 o1009345517 165286 May 20  2026 photo-g5.jpg
+-rw-r--r-- 1 u114546712 o1009345517 128555 Jul 13 09:47 photo-hero.jpg
+

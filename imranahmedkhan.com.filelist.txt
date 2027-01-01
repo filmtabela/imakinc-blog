@@ -1,0 +1,11 @@
+default.php.bak
+icon-192.png
+icon-512.png
+index-before-redesign.html
+index.html
+manifest.webmanifest
+photo-about.jpg
+photo-g2.jpg
+photo-g3.jpg
+photo-g5.jpg
+photo-hero.jpg

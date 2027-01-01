@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IMAK Inc — Marketing and Consulting Group</title>
+<meta name="description" content="IMAK Inc is a marketing and consulting group: social media, sales outreach, overseas education guidance and political consulting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{--navy:#08101E;--navy2:#0D1A2E;--accent:#197CC0;--accent2:#1E8FDE;--light:#EEF4FA;--white:#fff;--text:#1A2535;--muted:#5A6B80;--border:#D0DDE8;--gold:#C9A84C;}
+html{scroll-behavior:smooth;}
+body{font-family:'Plus Jakarta Sans',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;}
+a{color:inherit;}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(8,16,30,.96);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08);padding:0 5%;}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:68px;}
+.logo{font-family:'Lora',serif;font-size:1.5rem;font-weight:600;color:#fff;text-decoration:none;letter-spacing:-.01em;}
+.logo span{color:var(--accent);font-style:italic;}
+.nav-links{display:flex;gap:1.8rem;align-items:center;}
+.nav-links a{color:rgba(255,255,255,.72);text-decoration:none;font-size:.875rem;font-weight:500;}
+.nav-links a:hover{color:#fff;}
+.nav-cta{background:var(--accent);color:#fff!important;padding:.5rem 1.2rem;border-radius:6px;font-weight:600!important;}
+@media(max-width:820px){.nav-links a:not(.nav-cta){display:none;}}
+.hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:150px 5% 90px;}
+.hero-inner{max-width:1200px;margin:0 auto;}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:18px;}
+.hero h1{font-family:'Lora',serif;font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.08;font-weight:600;max-width:820px;}
+.hero h1 em{color:var(--accent2);}
+.hero p{font-size:1.1rem;line-height:1.7;color:rgba(255,255,255,.78);max-width:640px;margin:22px 0 30px;}
+.btn{display:inline-block;padding:13px 26px;border-radius:8px;font-weight:600;font-size:.95rem;text-decoration:none;margin:0 10px 10px 0;}
+.btn.p{background:var(--accent);color:#fff;}
+.btn.g{border:1px solid rgba(255,255,255,.35);color:#fff;}
+section{padding:80px 5%;}
+.wrap{max-width:1200px;margin:0 auto;}
+.label{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px;}
+h2{font-family:'Lora',serif;font-size:clamp(1.8rem,4vw,2.6rem);font-weight:600;line-height:1.15;margin-bottom:14px;}
+.lead{color:var(--muted);max-width:640px;line-height:1.7;margin-bottom:36px;}
+.units{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:20px;}
+.unit{background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;display:flex;flex-direction:column;}
+.unit .k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:10px;}
+.unit h3{font-family:'Lora',serif;font-size:1.45rem;font-weight:600;margin-bottom:10px;}
+.unit p{color:var(--muted);line-height:1.65;font-size:.95rem;flex:1;}
+.unit a.more{margin-top:18px;font-weight:600;font-size:.92rem;color:var(--accent);text-decoration:none;}
+.unit .soon{margin-top:18px;font-size:.88rem;color:var(--muted);font-style:italic;}
+.alt{background:var(--light);}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;}
+.how div{border-top:3px solid var(--accent);padding-top:14px;}
+.how b{display:block;font-family:'Lora',serif;font-size:1.2rem;margin-bottom:6px;}
+.how span{color:var(--muted);line-height:1.6;font-size:.94rem;}
+.contact{background:var(--navy);color:#fff;text-align:center;}
+.contact h2{color:#fff;}
+.contact p{color:rgba(255,255,255,.75);max-width:560px;margin:0 auto 26px;line-height:1.7;}
+footer{background:#050B15;color:rgba(255,255,255,.55);padding:34px 5%;font-size:.85rem;text-align:center;line-height:1.8;}
+footer a{color:rgba(255,255,255,.7);text-decoration:none;}
+</style>
+<link rel="canonical" href="https://imakinc.com/">
+<link rel="icon" type="image/png" href="/icon-192.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "IMAK Inc", "url": "https://imakinc.com/", "logo": "https://imakinc.com/icon-192.png", "email": "info@imakinc.com", "telephone": "+91-90001-71849", "address": {"@type": "PostalAddress", "addressLocality": "East Marredpally, Secunderabad", "addressRegion": "Telangana", "postalCode": "500026", "addressCountry": "IN"}}</script>
+</head>
+<body>
+<nav><div class="nav-inner">
+  <a href="/" class="logo">IMAK <span>Inc</span></a>
+  <div class="nav-links">
+    <a href="#units">Our units</a>
+    <a href="#how">How we work</a>
+    <a href="/overseas.html">IMAK Overseas</a>
+    <a href="/political-consulting.html">Political Consulting</a>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+  </div>
+</div></nav>
+<main>
+
+
+<header class="hero"><div class="hero-inner">
+  <div class="tag">IMAK Inc</div>
+  <h1>A marketing and consulting group for people who want to be <em>found, trusted and chosen.</em></h1>
+  <p>We help founders, professionals, institutions and campaigns build a clear presence and reach the right audience, at home and abroad. Social media, email outreach and sales marketing, handled end to end.</p>
+  <a class="btn p" href="https://wa.me/919000171849">Message us on WhatsApp</a>
+  <a class="btn g" href="#units">See our units</a>
+</div></header>
+
+<section id="units"><div class="wrap">
+  <div class="label">Our units</div>
+  <h2>One group, three ways we work</h2>
+  <p class="lead">Each unit has its own focus. They share one team, one standard of work and one way of dealing with clients: plain advice and clear deliverables.</p>
+  <div class="units">
+    <div class="unit"><div class="k">Marketing</div><h3>IMAK Advertising &amp; Marketing</h3>
+      <p>Social media, email outreach and sales campaigns for individuals and businesses that want more customers and a wider audience. We put your offer in front of the right people and track what brings enquiries.</p>
+      <a class="more" href="#contact">Discuss your project &rarr;</a></div>
+    <div class="unit"><div class="k">Education</div><h3>IMAK Overseas</h3>
+      <p>Free guidance for students applying to universities abroad: course and country selection, admissions, MBBS abroad and visa preparation.</p>
+      <a class="more" href="/overseas.html">Visit IMAK Overseas &rarr;</a></div>
+    <div class="unit"><div class="k">Consulting</div><h3>IMAK Political Consulting</h3>
+      <p>Research, strategy and communications support for political campaigns and parties, built on ground-level analysis of how elections are actually won.</p>
+      <a class="more" href="/political-consulting.html">Learn more &rarr;</a></div>
+  </div>
+</div></section>
+
+<section id="technology"><div class="wrap">
+  <div class="label">Technology</div>
+  <h2>Technology that supports your marketing</h2>
+  <p class="lead">A campaign brings enquiries. These help you catch them and follow through.</p>
+  <div class="how">
+    <div><b>Websites and apps</b><span>A clear place for people to find you and get in touch.</span></div>
+    <div><b>Enquiry tracking (CRM)</b><span>Every lead recorded, with its next follow-up.</span></div>
+    <div><b>Being found by AI assistants</b><span>Consistent information about your business, so assistants have accurate details to work with.</span></div>
+  </div>
+</div></section>
+
+<section id="how" class="alt"><div class="wrap">
+  <div class="label">How we work</div>
+  <h2>Simple, direct and accountable</h2>
+  <p class="lead">No jargon and no long contracts to start. We agree what success looks like, do the work and report back in plain language.</p>
+  <div class="how">
+    <div><b>1. Listen</b><span>We start with your goal and your audience, not with a package.</span></div>
+    <div><b>2. Plan</b><span>Positioning, messaging and content that say one clear thing well.</span></div>
+    <div><b>3. Reach out</b><span>Social posts and direct emails to the people who matter, with results tracked.</span></div>
+    <div><b>4. Refine</b><span>Regular updates, honest numbers and adjustments as results come in.</span></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="wrap">
+  <div class="label" style="color:var(--gold)">Contact</div>
+  <h2>Tell us what you want to achieve</h2>
+  <p>Send a short message about your project. We reply personally and tell you honestly whether and how we can help.</p>
+  <a class="btn p" href="https://wa.me/919000171849">WhatsApp</a>
+  <a class="btn g" href="mailto:info@imakinc.com">info@imakinc.com</a>
+</div></section>
+
+</main>
+<footer>
+  <div>&copy; 2026 IMAK Inc. All rights reserved.</div>
+  <div>East Marredpally, Secunderabad &ndash; 500026 &middot; <a href="tel:+919000171849">+91 90001 71849</a></div>
+  <div><a href="/overseas.html">IMAK Overseas</a> &middot; <a href="/political-consulting.html">Political Consulting</a> &middot; <a href="/terms-and-conditions.html">Terms</a> &middot; <a href="/refund-policy.html">Refund policy</a></div>
+<div class="imak-social" style="text-align:center;font-size:14px;padding:10px 0 4px;">IMAK Overseas Education on <a href="https://www.facebook.com/profile.php?id=61591951651456" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Facebook</a> · <a href="https://www.instagram.com/imakoverseas/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Instagram</a></div>
+<div style="text-align:center;font-size:12px;opacity:.75;padding:8px 0 4px;">Designed &amp; developed by <a href="https://ftech.co.in" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;">Fortune Tech</a></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Imran Ahmed Khan — Actor · Writer · Producer</title>
+  <meta name="description" content="Imran Ahmed Khan. Actor, screenwriter and producer based in Hyderabad. A background in theatre, film and television journalism. Feature screenplays in development in Hindi and regional cinema." />
+  <meta property="og:title" content="Imran Ahmed Khan" />
+  <meta property="og:description" content="Actor · Writer · Producer. Hyderabad." />
+  <meta property="og:url" content="https://imranahmedkhan.com/" />
+  <link rel="canonical" href="https://imranahmedkhan.com/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #08101E;
+      --navy-mid: #0d1a2e;
+      --navy-light: #112240;
+      --gold: #C9A84C;
+      --gold-light: #e0c27a;
+      --white: #F5F0E8;
+      --muted: #8892a4;
+      --accent: #197CC0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--navy);
+      color: var(--white);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 300;
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1.25rem 3rem;
+      background: rgba(8,16,30,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(201,168,76,0.12);
+    }
+
+    .nav-logo {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.1rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--white);
+      text-decoration: none;
+    }
+
+    .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+
+    .nav-links a {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-wa {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+      border: 1px solid rgba(201,168,76,0.4);
+      padding: 0.45rem 1.1rem;
+      transition: all 0.2s;
+    }
+
+    .nav-wa:hover { background: var(--gold); color: var(--navy); }
+
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      padding: 7rem 3rem 4rem;
+      gap: 4rem;
+      position: relative;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(25,124,192,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-text { z-index: 1; }
+
+    .hero-location {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .hero-location::before {
+      content: '';
+      display: inline-block;
+      width: 24px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(3rem, 5vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -0.01em;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 em { font-style: italic; color: var(--gold-light); }
+
+    .hero-roles {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.8rem;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-sub {
+      font-size: 1.2rem;
+      color: rgba(245,240,232,0.7);
+      max-width: 480px;
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+
+    .hero-tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 2.5rem; }
+
+    .hero-tag {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid rgba(136,146,164,0.3);
+      padding: 0.3rem 0.8rem;
+    }
+
+    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    .btn-primary {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      padding: 0.8rem 2rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary:hover { background: var(--gold-light); }
+
+    .btn-secondary {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--white);
+      border: 1px solid rgba(245,240,232,0.3);
+      padding: 0.8rem 2rem;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+    .hero-image { position: relative; height: 75vh; min-height: 500px; }
+
+    .hero-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+
+    .hero-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to right, var(--navy) 0%, transparent 30%),
+                  linear-gradient(to top, var(--navy) 0%, transparent 20%);
+    }
+
+    section { padding: 6rem 3rem; }
+
+    .section-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .section-label::after {
+      content: '';
+      flex: 1;
+      max-width: 40px;
+      height: 1px;
+      background: var(--gold);
+    }
+
+    .section-heading {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2rem, 3.5vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 3.5rem;
+      max-width: 600px;
+    }
+
+    .section-heading em { font-style: italic; color: var(--gold-light); }
+
+    #work { background: var(--navy-mid); }
+
+    .cards-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5px; }
+
+    .card {
+      background: var(--navy-light);
+      padding: 2.5rem;
+      border-top: 1px solid rgba(201,168,76,0.15);
+      transition: background 0.2s;
+    }
+
+    .card:hover { background: rgba(25,124,192,0.06); }
+
+    .card-num {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      margin-bottom: 1.2rem;
+    }
+
+    .card h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .card p { font-size: 1rem; color: rgba(245,240,232,0.65); line-height: 1.65; margin-bottom: 1.2rem; }
+
+    .card-status {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.62rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      border: 1px solid rgba(136,146,164,0.3);
+      padding: 0.25rem 0.7rem;
+      display: inline-block;
+    }
+
+    #currently { background: var(--navy); }
+    .now-list { border-top: 1px solid rgba(201,168,76,0.2); max-width: 900px; }
+    .now-row {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 2rem;
+      padding: 1.6rem 0;
+      border-bottom: 1px solid rgba(201,168,76,0.12);
+      align-items: baseline;
+    }
+    .now-key {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .now-row p { font-size: 1.15rem; color: rgba(245,240,232,0.8); line-height: 1.6; }
+    .now-row p a { color: var(--gold-light); text-decoration: none; border-bottom: 1px solid rgba(201,168,76,0.35); }
+    .now-row p a:hover { border-bottom-color: var(--gold); }
+
+    #about {
+      background: var(--navy-mid);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: start;
+    }
+
+    .about-image { position: relative; height: 70vh; min-height: 500px; }
+
+    .about-image img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to left, transparent 60%, var(--navy-mid) 100%);
+    }
+
+    .about-text { padding-top: 1rem; }
+
+    .about-text p { font-size: 1.1rem; color: rgba(245,240,232,0.75); line-height: 1.8; margin-bottom: 1.2rem; }
+
+    .about-facts { margin-top: 2rem; border-top: 1px solid rgba(201,168,76,0.2); padding-top: 2rem; }
+
+    .fact { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 0.8rem; }
+
+    .fact-dot { width: 4px; height: 4px; border-radius: 50%; background: var(--gold); margin-top: 0.6rem; flex-shrink: 0; }
+
+    .fact p { font-size: 0.95rem !important; margin-bottom: 0 !important; }
+
+    #connect { background: var(--navy); }
+
+    .connect-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
+
+    .connect-links { display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2.5rem; }
+
+    .connect-link {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid rgba(201,168,76,0.15);
+      text-decoration: none;
+      color: var(--white);
+      transition: all 0.2s;
+      font-size: 1rem;
+    }
+
+    .connect-link:hover { border-color: var(--gold); background: rgba(201,168,76,0.05); }
+
+    .connect-link-icon { font-size: 1.1rem; width: 28px; text-align: center; }
+
+    .connect-link-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .contact-form { display: flex; flex-direction: column; gap: 1rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+
+    .form-group label {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.65rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: var(--navy-light);
+      border: 1px solid rgba(201,168,76,0.2);
+      color: var(--white);
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1rem;
+      padding: 0.75rem 1rem;
+      outline: none;
+      transition: border-color 0.2s;
+      width: 100%;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+
+    .form-group select option { background: var(--navy-mid); }
+    .form-group textarea { resize: vertical; min-height: 120px; }
+
+    .form-submit {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: var(--gold);
+      color: var(--navy);
+      border: none;
+      padding: 0.9rem 2.5rem;
+      cursor: pointer;
+      transition: all 0.2s;
+      align-self: flex-start;
+    }
+
+    .form-submit:hover { background: var(--gold-light); }
+    .form-note { font-family: 'Inter', sans-serif; font-size: 0.7rem; color: var(--muted); margin-top: 0.5rem; }
+
+    footer {
+      background: var(--navy);
+      border-top: 1px solid rgba(201,168,76,0.12);
+      padding: 2.5rem 3rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-copy { font-family: 'Inter', sans-serif; font-size: 0.72rem; color: var(--muted); letter-spacing: 0.06em; }
+
+    .footer-links { display: flex; gap: 2rem; flex-wrap: wrap; }
+
+    .footer-links a {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover { color: var(--gold); }
+
+    @media (max-width: 1100px) {
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      nav { padding: 1rem 1rem; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 6rem 1rem 3rem; gap: 2rem; }
+      .hero-image { height: 50vh; min-height: 300px; }
+      section { padding: 4rem 1rem; }
+      .now-row { grid-template-columns: 1fr; gap: 0.4rem; }
+      #about, .connect-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+      footer { flex-direction: column; align-items: flex-start; padding: 2rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#" class="nav-logo">Imran <span style="color:var(--gold)">Ahmed</span> Khan</a>
+    <ul class="nav-links">
+      <li><a href="#work">Work</a></li>
+      <li><a href="#currently">Currently</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#connect">Connect</a></li>
+    </ul>
+    <a href="https://wa.me/919000171849" class="nav-wa" target="_blank" rel="noopener">WhatsApp</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <div class="hero-location">Hyderabad · India</div>
+      <h1>Imran<br><em>Ahmed</em><br>Khan</h1>
+      <div class="hero-roles">Actor · Writer · Producer</div>
+      <p class="hero-sub">A storyteller from theatre, film and television. I act, I write feature films, and I help bring stories to the screen in Hindi and regional cinema.</p>
+      <div class="hero-tags">
+        <span class="hero-tag">Acting</span>
+        <span class="hero-tag">Screenwriting</span>
+        <span class="hero-tag">Production</span>
+        <span class="hero-tag">Hindi &amp; Regional Cinema</span>
+      </div>
+      <div class="hero-ctas">
+        <a href="#connect" class="btn-primary">Get in Touch</a>
+        <a href="https://www.instagram.com/iamkhakhan/" class="btn-secondary" target="_blank" rel="noopener">Instagram →</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="photo-hero.jpg" alt="Imran Ahmed Khan" />
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-label">Work</div>
+    <h2 class="section-heading">Three crafts.<br><em>One story.</em></h2>
+    <div class="cards-grid">
+      <div class="card">
+        <div class="card-num">01 — Acting</div>
+        <h3>Actor</h3>
+        <p>Trained on the stage and in front of the camera. Drawn to layered, intense characters — crime, power and the people caught inside them.</p>
+        <span class="card-status">Available for roles</span>
+      </div>
+      <div class="card">
+        <div class="card-num">02 — Writing</div>
+        <h3>Screenwriter</h3>
+        <p>Feature screenplays registered with the Screenwriters Association — thrillers and character-driven dramas in Hindi and regional cinema.</p>
+        <span class="card-status">Several in development</span>
+      </div>
+      <div class="card">
+        <div class="card-num">03 — Production</div>
+        <h3>Producer</h3>
+        <p>Developing projects from page to screen — shaping the story, bringing the right people together and seeing it through the shoot.</p>
+        <span class="card-status">Open to collaborations</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="currently">
+    <div class="section-label">Currently</div>
+    <h2 class="section-heading">What's on<br><em>the desk.</em></h2>
+    <div class="now-list">
+      <div class="now-row">
+        <div class="now-key">Writing</div>
+        <p>Several feature screenplays in development across thriller and drama. One is being taken to lead talent.</p>
+      </div>
+      <div class="now-row">
+        <div class="now-key">Screen</div>
+        <p>Open to acting roles and production work on feature films and streaming projects.</p>
+      </div>
+      <div class="now-row">
+        <div class="now-key">Open to</div>
+        <p>Conversations with producers, directors, casting teams and platforms. <a href="#connect">Get in touch</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about-image">
+      <img src="photo-about.jpg" alt="Imran Ahmed Khan" />
+    </div>
+    <div class="about-text">
+      <div class="section-label">About</div>
+      <p>Imran Ahmed Khan started in theatre and film, and never left it.</p>
+      <p>Along the way he worked in television journalism, interviewing political leaders on camera — work that taught him how people speak when it matters, and how power really moves. That instinct runs through everything he writes and plays.</p>
+      <p>Today he acts, writes feature screenplays registered with the Screenwriters Association, and works on bringing stories to the screen in Hindi and regional cinema. He is based in Hyderabad.</p>
+      <div class="about-facts">
+        <div class="fact"><div class="fact-dot"></div><p>Actor — theatre and screen</p></div>
+        <div class="fact"><div class="fact-dot"></div><p>Feature screenwriter — registered with the Screenwriters Association</p></div>
+        <div class="fact"><div class="fact-dot"></div><p>Former television journalist and on-camera interviewer</p></div>
+        <div class="fact"><div class="fact-dot"></div><p>Hyderabad-based, working in Hindi and regional cinema</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect">
+    <div class="section-label">Connect</div>
+    <h2 class="section-heading" style="margin-bottom:3rem;">Let's<br><em>talk.</em></h2>
+    <div class="connect-grid">
+      <div>
+        <p style="font-size:1.1rem;color:rgba(245,240,232,0.7);margin-bottom:2rem;line-height:1.75;">Producers, directors, casting teams, platforms and media. Direct communication is preferred.</p>
+        <div class="connect-links">
+          <a href="https://wa.me/919000171849" class="connect-link" target="_blank" rel="noopener">
+            <span class="connect-link-icon">💬</span>
+            <div><div class="connect-link-label">WhatsApp</div>+91 90001 71849</div>
+          </a>
+          <a href="mailto:imran@imranahmedkhan.com" class="connect-link">
+            <span class="connect-link-icon">✉</span>
+            <div><div class="connect-link-label">Email</div>imran@imranahmedkhan.com</div>
+          </a>
+          <a href="https://www.instagram.com/iamkhakhan/" class="connect-link" target="_blank" rel="noopener">
+            <span class="connect-link-icon">◈</span>
+            <div><div class="connect-link-label">Instagram</div>@iamkhakhan</div>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/xeedagpq" method="POST" id="contact-form">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required placeholder="Full name" />
+          </div>
+          <div class="form-group">
+            <label for="contact">Email or WhatsApp</label>
+            <input type="text" id="contact" name="contact" required placeholder="How to reach you" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="purpose">Purpose</label>
+          <select id="purpose" name="purpose">
+            <option value="">Select a reason</option>
+            <option value="Casting">Casting / acting role</option>
+            <option value="Script">Script or writing</option>
+            <option value="Production">Production / collaboration</option>
+            <option value="Media">Media</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required placeholder="What's on your mind..."></textarea>
+        </div>
+        <button type="submit" class="form-submit">Send Message</button>
+        <p class="form-note" id="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-copy">Imran Ahmed Khan © 2026 — All rights reserved</div>
+    <div class="footer-links">
+      <a href="https://www.instagram.com/iamkhakhan/" target="_blank" rel="noopener">Instagram</a>
+      <a href="mailto:imran@imranahmedkhan.com">Email</a>
+    </div>
+  </footer>
+
+  <script>
+    const form = document.getElementById('contact-form');
+    const status = document.getElementById('form-status');
+
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const btn = form.querySelector('.form-submit');
+      btn.textContent = 'Sending...';
+      btn.disabled = true;
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' }
+        });
+        if (res.ok) {
+          status.textContent = 'Message received. Will be in touch shortly.';
+          status.style.color = '#C9A84C';
+          form.reset();
+        } else {
+          status.textContent = 'Something went wrong. Please try WhatsApp instead.';
+          status.style.color = '#888';
+        }
+      } catch {
+        status.textContent = 'Network error. Please try WhatsApp instead.';
+        status.style.color = '#888';
+      }
+      btn.textContent = 'Send Message';
+      btn.disabled = false;
+    });
+
+    window.addEventListener('scroll', function() {
+      const nav = document.querySelector('nav');
+      nav.style.borderBottomColor = window.scrollY > 50
+        ? 'rgba(201,168,76,0.25)'
+        : 'rgba(201,168,76,0.12)';
+    });
+    // In-page links: smooth scroll without adding #section to the address bar
+    document.querySelectorAll('a[href^="#"]').forEach(function(link) {
+      link.addEventListener('click', function(e) {
+        const id = link.getAttribute('href').slice(1);
+        const target = id ? document.getElementById(id) : null;
+        e.preventDefault();
+        if (target) target.scrollIntoView({ behavior: 'smooth' });
+        else window.scrollTo({ top: 0, behavior: 'smooth' });
+        history.replaceState(null, '', location.pathname + location.search);
+      });
+    });
+  </script>
+</body>
+</html>
